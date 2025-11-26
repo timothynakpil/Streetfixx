@@ -1,0 +1,11 @@
+id,area_name,province,region,issue_type,status,severity,latitude,longitude,created_at,description
+1,Manila,Metro Manila,NCR,Pothole,Open,4,14.5995,120.9842,2024-04-05,"Large pothole near major intersection"
+2,Quezon City,Metro Manila,NCR,Road Crack,In Progress,3,14.6760,121.0437,2024-03-12,"Cracks expanding along bus lane"
+3,Cebu City,Cebu,Central Visayas,Drainage Issue,Open,5,10.3157,123.8854,2024-02-28,"Flooding after short rain showers"
+4,Davao City,Davao del Sur,Davao Region,Signage,Resolved,2,7.1907,125.4553,2024-01-20,"Damaged directional signage"
+5,Baguio City,Benguet,Cordillera,Surface Wear,In Progress,3,16.4023,120.5960,2024-02-10,"Uneven asphalt in downhill curve"
+6,Iloilo City,Iloilo,Western Visayas,Pothole,Open,4,10.7202,122.5621,2024-03-18,"Series of potholes near market"
+7,Zamboanga City,Zamboanga del Sur,Zamboanga Peninsula,Road Crack,Resolved,2,6.9214,122.0790,2024-01-30,"Minor cracks along coastal road"
+8,Cagayan de Oro,Misamis Oriental,Northern Mindanao,Drainage Issue,Open,5,8.4542,124.6319,2024-04-01,"Clogged culverts causing pooling"
+9,Naga City,Camarines Sur,Bicol Region,Signage,In Progress,1,13.6218,123.1948,2024-03-05,"Missing pedestrian signage"
+10,Tacloban City,Leyte,Eastern Visayas,Surface Wear,Open,3,11.2433,125.0083,2024-02-15,"Worn-out surface near port"
